@@ -13,4 +13,5 @@ No matched-compute claim is made.
 
 Evaluator portability changes only remove internal paths/imports. Scoring and inference protocol retained.
 Local checks cover syntax, data counts, memory planner fixtures and command entries.
-No GPU prediction or baseline training was run for this handoff. Native baseline8B training remains integration work.
+Remote CPU regression on an existing frozen Rlearn G3 prediction covered all1718 queries: every per-query correct value and all four summaries exactly matched the original scorer. No new prediction or GPU work was used.
+No baseline training was run for this handoff. Native baseline8B training remains integration work.
