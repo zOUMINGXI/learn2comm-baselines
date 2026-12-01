@@ -1,0 +1,4 @@
+vllm==0.25.1
+transformers==5.14.1
+math-verify==0.9.0
+evalplus==0.3.1

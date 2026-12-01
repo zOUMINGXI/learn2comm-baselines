@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen3-8B-Base",
+  "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+  "eos_token_id": 151643,
+  "seeds": [
+    190321,
+    190322,
+    190323
+  ],
+  "lora": {
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "benchmarks": {
+    "CruxEval-O": 800,
+    "MBPP+": 378,
+    "MATH-500": 500,
+    "AMC23": 40
+  },
+  "evaluation": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_output_tokens": 4096,
+    "attempts": 1,
+    "thinking": false,
+    "tools": false,
+    "precision": "bfloat16",
+    "prompt": "native Base ChatML; unchanged frozen row prompt"
+  },
+  "budget": {
+    "status": "full_pipeline_matching_pending_cost_reconciliation",
+    "capability_updates": 3,
+    "per_update_grpo_steps": 96,
+    "per_update_new_responses": 1536,
+    "per_update_source_sft_steps": 32,
+    "per_update_sft_contexts": 512,
+    "outer_communication_training_seeds": 1
+  }
+}

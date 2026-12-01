@@ -1,0 +1,13 @@
+{
+  "method": "r_zero",
+  "seed": 190321,
+  "stage": "challenger",
+  "generated_input_tokens": 0,
+  "generated_output_tokens": 0,
+  "optimizer_input_tokens": 0,
+  "optimizer_updates": 0,
+  "allocated_gpu_seconds": 0,
+  "failed_attempt_cost_included": true,
+  "shared_cost_allocation": "report shared total and lineage marginal separately",
+  "status": "template_not_measured"
+}

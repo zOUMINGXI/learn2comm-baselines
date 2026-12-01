@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+vendor/
+models/
+runs/
+results/
+*.safetensors
+*.pt
+*.log

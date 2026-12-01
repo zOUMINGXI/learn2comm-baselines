@@ -1,0 +1,15 @@
+{
+  "absolute_zero": {
+    "repo": "https://github.com/LeapLabTHU/Absolute-Zero-Reasoner.git",
+    "commit": "484afa480c8f6fd77faa3d35451f24f287f58ee1"
+  },
+  "r_zero": {
+    "repo": "https://github.com/Chengsong-Huang/R-Zero.git",
+    "commit": "5699329d018d79535b7910abdedf5a6eebf355fd"
+  },
+  "agent0": {
+    "repo": "https://github.com/aiming-lab/Agent0.git",
+    "commit": "f775b5101e62fe92976831adf4a21a38fcc0a767",
+    "subdir": "Agent0"
+  }
+}
