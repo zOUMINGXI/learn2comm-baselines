@@ -1,5 +1,11 @@
-import argparse,csv,io,json,subprocess
+import argparse,csv,io,json,os,subprocess
 def plan(rows,mode):
+    mask=os.environ.get('CUDA_VISIBLE_DEVICES')
+    if mask is not None:
+        allowed={x.strip() for x in mask.split(',') if x.strip()}
+        if any(not x.isdigit() for x in allowed):
+            return dict(ready=False,mode=mode,devices=[],reason='UUID or scheduler-remapped CUDA mask: choose devices through the scheduler, then use evaluation/generate.py directly.')
+        rows=[r for r in rows if str(r[0]).strip() in allowed]
     selected=[]
     floor=32*1024 if mode=='eval' else 80*1024
     for index,total,free in rows:

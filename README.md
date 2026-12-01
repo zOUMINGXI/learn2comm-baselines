@@ -22,6 +22,7 @@ smoke-only用4条合成请求，不给benchmark分。正式评分执行生成的
 PEFT checkpoint增加 --adapter /path/to/final --seed 190321，其他协议相同。
 合并模型用 --model-base /path/to/merged，保留官方Base tokenizer/config。
 --wait-seconds 30等待显存；自动选当前最空的1卡，至少32GiB空闲，预留6GiB，BF16低并发4/高并发32。
+数字CUDA_VISIBLE_DEVICES限制会被遵守，UUID/调度器重映射需走调度器及直接generate.py入口。
 规划快照无法保证新任务进入后的显存，不改greedy/4096/8192上下文。
 
 ## baseline适配
