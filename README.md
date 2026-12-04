@@ -40,3 +40,8 @@ PEFT checkpoint增加 --adapter /path/to/final --seed 190321，其他协议相�
 每seed提交checkpoint位置、配置、环境、patch、成本与四项结果。模型与大日志存执行人的远端。
 固定评测数据和出处见 [data/README](data/README.md)，测试题仅供最后评分。
 本仓库不会绑定原实验机器，也没有启动原GPU队列。
+
+## LEARN2COMM 自有方法核心代码
+
+首批可独立运行的 CPU 核心接口已放在 [method/](method/README.zh-CN.md)：接收者条件化教学、程序提取、批次长期反馈到消息偏好、交叉配对分析。
+包含英文说明、合成示例与 6 项 CPU 测试。完整 GPU 训练、课程生成与调度链尚未在此发布；具体范围见 [method/README.md](method/README.md)。
